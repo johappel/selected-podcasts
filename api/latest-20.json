@@ -26,6 +26,285 @@
     "language": "de"
   },
   {
+    "id": "dlf-kultur-heute:61d6fb57-a57b-50ba-a675-c713042eb7cf",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kulturmeldungen 28.11.2026",
+    "summary": "Siniawski, Adalbert www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-28T16:57:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kulturmeldungen-28-11-102.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/kulturmeldungen_28112026_dlf_20261128_1757_242bcb7d.mp3?refId=kultur-heute-104",
+    "duration": "3 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f0bb5769-2769-5d6e-95c1-726f468f21a8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Der Meister und Margarita\" - Groteskes Moskau-Panorama am Theater Mannheim",
+    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-28T16:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/der-meister-und-margarita-groteskes-moskau-panorama-am-theater-mannheim-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_meister_und_margarita_groteskes_moskau_panorama_am_dlf_20261128_1752_8c310471.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:be850c09-b1a8-54e7-ba5d-948673aedf5e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "War Oma Nazi? \"Die Zeit\"-Datenprojekt über Frauen in der NS-Diktatur",
+    "summary": "Luerweg, Susanne; Kramer, Nicole www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-28T16:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/war-oma-nazi-die-zeit-datenprojekt-ueber-frauen-in-der-ns-diktatur-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/war_oma_nazi_die_zeit_datenprojekt_ueber_frauen_in_der_ns_dlf_20261128_1741_ff304841.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4b4f2ec4-e655-5a67-9246-53100af97c88",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Der Nussknacker\" - Berlin erneuert den Ballett-Klassiker",
+    "summary": "Nehring, Elisabeth www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-28T16:36:00.000Z",
+    "url": "https://www.deutschlandfunk.de/der-nussknacker-berlin-erneuert-den-ballett-klassiker-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_nussknacker_berlin_erneuert_den_ballett_klassiker_dlf_20261128_1736_a72f66f8.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:70bd2563-fa53-5995-8379-b93990b26dc9",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Labor des urbanen Gedächtnisses - Eröffnung des London Museum Smithfield",
+    "summary": "Pfister, Sandra www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-28T16:31:20.000Z",
+    "url": "https://www.deutschlandfunk.de/labor-des-urbanen-gedaechtnisses-eroeffnung-des-london-museum-smithfield-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/labor_des_urbanen_gedaechtnisses_eroeffnung_des_london_dlf_20261128_1731_da2ea2d9.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:ad8626f1-65fd-5fa2-a10c-543c6381ade7",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wechseln Sie zu unserem Podcast \"KI verstehen\"!",
+    "summary": "Computer- und KI-Themen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Computer und KI finden Sie im Podcast <a href=\"https://www.deutschlandfunk.de/ki-verstehen-102.html\" rel=\"noopener\" target=\"_blank\">“KI verstehen”</a>. Die Sendung läuft immer montags um 19.05 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-computer-und-kommunikation-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/aa/FILE_aaa2607d70d1bfba7530ac91140aeacf/computer-und-kommunikation-podcast-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_computer_und_kommunikation_dlf_20261130_0940_49d4519c.mp3?refId=corso-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeit-wie-war-das-noch-mal:9bf8dff6-893e-407d-9f8e-f80f62180194",
+    "source": "zeit-wie-war-das-noch-mal",
+    "sourceTitle": "Wie war das noch mal? – DIE ZEIT",
+    "type": "rss",
+    "title": "Adel und Hochstapelei: Der Fürst der Diebe",
+    "summary": "<p>Am Heiligen Abend des Jahres 1900 begibt sich im Hotel Bristol an der Berliner Prachtstraße Unter den Linden ein Mann in nobler Klamotte auf Raubzug: Zimmer für Zimmer durchstreift er, und wo ihn keiner stört, weil die Damen und Herren gerade das Christfest zelebrieren, da stiehlt er seelenruhig Schmuck und Gold. Das Diebesgut versteckt er in seinem Zimmer, auch er hat eingecheckt im noblen Haus. Und zwar unter dem Namen »Fürst Lahovary«. Das ist dreist gelogen: Weder ist der Mann adlig, noch heißt er Lahovary. Sein Name lautet Georges Manolescu, er ist Sohn eines Soldaten und stammt aus Rumänien. Manolescu ist ein Meisterdieb, ein Hochstapler, ja der Erfinder dieser Zunft, »Fürst der Diebe« nennt er sich später in seiner Autobiografie. <br><br>Um die Jahrhundertwende gerät die alte Ordnung Europas ins Wanken: Industrialisierung und die neuen Massenbewegungen schütteln Leben und Alltag der Menschen kräftig durch. Das Bürgertum läuft dem Adel den Rang ab. Die moderne Großstadt entsteht: In den Lobbys der Hotels, in den Cafés und Bars treffen Menschen aufeinander, deren Wege sich zuvor nie gekreuzt hatten. Der Adel verlässt seine Schlösser und nimmt Quartier in feinen Hotelpalästen. Erfolgreiche Großbürger ahmen den Adel nach und errichten sich herrschaftliche Villen in den Vorstädten. Große Warenhäuser und prachtvolle Einkaufsstraßen, mondäne Bälle und verruchte Nachtlokale locken sie. Und sie ziehen auch die Gestalten der Halbwelt an: Doch wie kommt einer wie Georges Manolescu, der zuerst als klassischer Dieb und Kleinkrimineller eine Karriere macht, auf die Idee, den Habitus seiner Opfer nachzuahmen? <br><br>In unserer neuen Folge erzählen wir die Geschichte dieses berühmten Hochstaplers, der den Adel nicht nur nachahmt, sondern schließlich gar eine deutsche Gräfin heiratet. Wir blicken auf andere Beispiele aus der Zeit um 1900, wie den Hauptmann von Köpenick. Und wir besprechen auch, was Thomas Mann so faszinierte an der Geschichte, dass er dem Hochstapler Manolescu durch »Felix Krull« ein literarisches Denkmal setzte. Mit dem Historiker Tobias Becker erörtern wir, was es über die deutsche Gesellschaft der Weimarer Republik aussagt, dass es einigen Hochstaplern derartig gut gelang, Adlige zu spielen – und welches Zeugnis diese Köpenickiaden dem Adel selbst ausstellen. <br><br>Unser aktuelles ZEIT-Geschichte-Heft widmet sich der Frage: »Der deutsche Adel – gibt es ihn noch?« Sie erhalten das Heft online im <a href=\"https://shop.zeit.de/sortiment/zeit-kiosk/zeit-magazine/zeit-geschichte\" rel=\"noopener\" target=\"_blank\">ZEIT Shop</a> oder im Handel. <a href=\"https://abo.zeit.de/zg-testen/?icode=01w0169k0575angaudall2110&utm_medium=audio&utm_source=zgpodcast&utm_campaign=zg_zon_podcast&utm_content=&wt_zmc=audall.int.zabo.zgpodcast.zg_zon_podcast....x\" rel=\"noopener\" target=\"_blank\">Unter diesem Link</a> können Sie eine Gratisausgabe von ZEIT Geschichte zum Testen bestellen. </p><p><i>Alle Folgen des Podcasts hören Sie </i><a href=\"https://eur06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.zeit.de%2Fserie%2Fwie-war-das-noch-mal&data=05%7C02%7Cmarkus.flohr%40zeit.de%7C4b211f919a4f4404b27808dde67f216c%7Cf6fef55b9aba48ae9c6d7ee8872bd9ed%7C0%7C0%7C638920155894085285%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UQxp5ZiyIwq2h66PFE7Bn%2F7RqLjfkwFIqpKJdIxcN0k%3D&reserved=0\" rel=\"noopener\" target=\"_blank\"><i>hier</i></a><i>. Die Redaktion erreichen Sie per Mail unter </i><i>zeitgeschichte@zeit.de</i></a><i>.</i> </p><p><br><strong>Bücher, die wir gelesen haben und empfehlen möchten: </strong><br><br>Georges Manolescu: »Fürst Lahovary. Mein abenteuerliches Leben als Hochstapler«, Manesse Verlag, München 2020 (erstmals erschienen bei Langenscheidt 1905)<br><br>Tobias Becker (unter anderen): »Hochstapelei. Eine Kulturgeschichte der Täuschung im 20. Jahrhundert«, Verbrecher Verlag, Berlin 2026 <br><br>Thomas Mann: »Bekenntnisse des Hochstaplers Felix Krull«, Nikol Verlag, Hamburg 2026 (erste Fassung erschienen bei Rikola und DVA von 1922/23 an) <br><br>Erich Wulffen: »Georges Manolescu und seine Memoiren. Kriminalpsychologische Studie«, Paul Langenscheidt, Berlin 1907</p>\n<p><p><a href=\"https://abo.zeit.de/zg-testen/?icode=01w0557k1001angaudall2403&utm_medium=audio&utm_source=shownotes&utm_campaign=standard&utm_content=01w0557k1001angaudall2403&wt_zmc=audall.Int.zabo.shownotes.standard.x\" rel=\"noopener\" target=\"_blank\"><i><strong>Hier</strong></i></a><i> können Sie eine aktuelle Gratisausgabe von ZEIT Geschichte zum Testen bestellen. Sie bekommen das Heft zum Bauernkrieg, aber auch viele andere, im Handel oder online im ZEIT Shop.</i></p><p>Vergünstigtes Podcast-Abo für ZEIT GESCHICHTE-Leser <a href=\"https://abo.zeit.de/podcast_8w_gratis_plusrabatt_zgpodcast/?icode=01w0813k1001angaudint2601&utm_medium=audio&utm_source=geschichtspodcast_redaktion&utm_campaign=Standard&utm_content=01w0813k1001angaudint2601&wt_zmc=audint.Int.zabo.geschichtspodcast_redaktion.Standard.x\" rel=\"noopener\" target=\"_blank\">zeit.de/abo-geschichte.</a><br> </p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen</a>. Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT</strong>. <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Angebot</a>. </p>",
+    "date": "2026-11-28T15:04:41.000Z",
+    "url": "https://www.zeit.de/serie/wie-war-das-nochmal",
+    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/f57c3e5e-6f9d-47aa-90bc-0dec153dc682/3000x3000/wie-war-das-noch-mal.jpg?aid=rss_feed",
+    "audio": "https://zeitonline.simplecastaudio.com/4d384d00-4f76-41fc-ac1c-8ff9276a7999/episodes/afcf627e-8a6c-4b39-b3e0-cd69acc1f9d7/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d384d00-4f76-41fc-ac1c-8ff9276a7999&awEpisodeId=afcf627e-8a6c-4b39-b3e0-cd69acc1f9d7&feed=DV4gq1zP",
+    "duration": "1 Std 11 Min",
+    "tags": [
+      "geschichte",
+      "zeitgeschichte",
+      "gesellschaft",
+      "bildung",
+      "zeit"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:180a6952-a5a2-5479-9507-f19a73fef8e1",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "US-Musikerin Star Moles - Der Charme des Unperfekten",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:30:22.000Z",
+    "url": "https://www.deutschlandfunk.de/us-musikerin-star-moles-der-charme-des-unperfekten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/us_musikerin_star_moles_der_charme_des_unperfekten_dlf_20261128_1530_64b0a316.mp3?refId=corso-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:055a7f09-2a6b-5699-a817-3df3aed4182c",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Peter Gabriel - Kreist da einer um sich selbst?",
+    "summary": "Reil, Juliane www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:20:00.000Z",
+    "url": "https://www.deutschlandfunk.de/peter-gabriel-kreist-da-einer-um-sich-selbst-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/peter_gabriel_kreist_da_einer_um_sich_selbst_dlf_20261128_1520_c75eba7d.mp3?refId=corso-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:b8b75acb-c53d-5b71-8b43-49379226c960",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Musikerin Blush Always - Die Kunst, sich mehr zuzutrauen",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:10:00.000Z",
+    "url": "https://www.deutschlandfunk.de/musikerin-blush-always-die-kunst-sich-mehr-zuzutrauen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/musikerin_blush_always_die_kunst_sich_mehr_zuzutrauen_dlf_20261128_1510_9faddd72.mp3?refId=corso-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:ccb816096db9370007638f4d822dc402",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Party bei Tiffany - Truman Capotes \"Black and White Ball\"",
+    "summary": "<p>Der Starautor lädt ein und alle wollen auf die Gästeliste: Truman Capote feiert am 28.11.1966 den Erfolg seines Buchs \"Kaltblütig\". Der Höhepunkt eines tragischen Lebens.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christiane Kopka:</strong><br><ul><li>warum die komplette Gästeliste von Truman Capotes Ball in der New York Times veröffentlicht wird,</li><li>dass die Masken vieler Gäste mehr kosten als eine durchschnittliche Monatsmiete,</li><li>wie Capote aus einem vierfachen Mord den Bestseller \"Kaltblütig\" macht,</li><li>warum Capote die Verfilmung von \"Frühstück bei Tiffany\" hasst.</li></ul><br>Am 28. November 1966 lädt Truman Capote zur Party seines Lebens: Zum \"Black and White Ball\" kommen 540 Gäste ins New Yorker Plaza Hotel - darunter Filmstars, Politiker, Adelige und Society-Größen. Mit dem glamourösen Maskenball feiert der Autor den Erfolg seines Bestsellers \"Kaltblütig\" und inszeniert sich als Mittelpunkt der US-amerikanischen Gesellschaft.<br><br>Für Capote, der als ungeliebtes Kind aus den Südstaaten aufwächst und sich mit Talent und Ehrgeiz nach oben kämpft, geht damit ein Lebenstraum in Erfüllung. Die rauschende Nacht in Schwarz und Weiß wird zum Medienereignis und gilt bis heute als eine der berühmtesten Parties des 20. Jahrhunderts. Gleichzeitig markiert sie den Höhepunkt seiner Karriere - denn auf den Glanz folgen persönliche Krisen, Sucht und Absturz.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Anuschka Roshani, Autorin und Herausgeberin der Werke Truman Capotes</li><li>Anuschka Roshani: Truboy. Mein Sommer mit Truman Capote. Zürich/Berlin 2024</li><li>Gerald Clarke: Truman Capote. Eine Biographie. Zürich 2007</li><li>Truman Capote: Andere Stimmen, andere Räume. Zürich 2016</li><li>Truman Capote: Frühstück bei Tiffany. Zürich 2008</li><li>Truman Capote: Kaltblütig. Zürich 2013</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Doku: <a href=\"https://www1.wdr.de/radio/wdr3/programm/sendungen/wdr3-kulturfeature/kulturfeature-harper-lee-truman-capote-amerikanische-literatur-100.html\" rel=\"noopener\" target=\"_blank\">Harper Lee, Truman Capote und der amerikanische Süden</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-wer-die-nachtigall-stoert-100.html\" rel=\"noopener\" target=\"_blank\">11. Juli 1960 - Roman \"Wer die Nachtigall stört\" erscheint</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/audrey-hepburn-schauspielerin-102.html\" rel=\"noopener\" target=\"_blank\">20.01.1993 - Todestag von Audrey Hepburn </a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Christiane Kopka<br>Redaktion: Emily Jeuckens und Sefa Inci Suvak<br>Technik: Theo Kramer",
+    "date": "2026-11-28T05:00:09.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-party-bei-tiffany-truman-capotes-black-white-ball-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-capote-black-and-white-ball-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/19/57bbc4d1-89ed-4857-8a03-b203cc61fd32/57bbc4d1-89ed-4857-8a03-b203cc61fd32_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:7deb3949-d4cf-5d2b-8692-cf02d88cbcd8",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -220,290 +499,6 @@
       "biografie",
       "interview",
       "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:cad14431-3c45-5873-8efa-a6902d458c80",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zeitzeugen im Gespräch: Die niederländische Autorin Martine Letterie",
-    "summary": "Longerich, Melanie www.deutschlandfunk.de, Zeitzeugen im Gespräch",
-    "date": "2026-11-26T18:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/zeitzeugen-im-gespraech-die-niederlaendische-autorin-martine-letterie-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_0/5a/FILE_05a0ba12a187a952b23a1f5a07672ef2/zeitzeugen-im-gespraech-108-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/zeitzeugen_im_gespraech_die_niederlaendische_autorin_martine_dlf_20261126_1915_0a26f9d9.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "55 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-04042402266227618",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Ökonomin Claudia Kemfert im Talk über die Energiewende",
-    "summary": "Für die Ökonomin Prof. Claudia Kemfert ist Klimaschutz kein Idealismus, sondern auch wirtschaftliche Vernunft. Als Vize-Vorsitzende des Sachverständigenrates für Umweltfragen berät Kemfert seit Jahren die verschiedenen Bundesregierungen, gilt als eine der einflussreichsten Stimmen der deutschen Klimadebatte. Außerdem lehrt sie an der Leuphana Universität Lüneburg. Auf dem Roten Sofa wollen wir uns von Prof. Claudia Kemfert erklären lassen, warum Deutschland aus ihrer Sicht die Energiewende braucht und weshalb wir davon vielleicht auch profitieren können.",
-    "date": "2026-11-26T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/oekonomin-claudia-kemfert-im-talk-ueber-die-energiewende,audio-3621134.html",
-    "image": "https://images.ndr.de/image/37e9b807-4d99-44ff-9aa1-e30848d3acfa/AAABohkchRc/AAABnSStX0g/1x1-big/screenshot-268032.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1126/AU-20261126-2225-2100.mp3",
-    "duration": "33 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:2978de02-2a28-5130-961f-bac9e973ea88",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kulturmeldungen 26.11.2026",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-26T16:55:58.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-26-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/kulturmeldungen_26112026_dlf_20261126_1755_58f01aae.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bca6b1fc-8d70-54ea-a6ff-70cb9893d761",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Alles Glück der Welt\" - Musikalische Komödie nach Thomas Brasch a.d. Volksbühne",
-    "summary": "Laages, Michael www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-26T16:50:19.000Z",
-    "url": "https://www.deutschlandfunk.de/alles-glueck-der-welt-musikalische-komoedie-nach-thomas-brasch-a-d-volksbuehne-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/alles_glueck_der_welt_musikalische_komoedie_nach_thomas_dlf_20261126_1750_98ef0f8b.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ea43e1c2-5d09-55d0-bdeb-ff910c2b8092",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Carpathia\" - Das Dracula-Ballett von Edward Clug am Bayerischen Staatsballett",
-    "summary": "Hüster, Wiebke www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-26T16:46:15.000Z",
-    "url": "https://www.deutschlandfunk.de/carpathia-das-dracula-ballett-von-edward-clug-am-bayerischen-staatsballett-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/carpathia_das_dracula_ballett_von_edward_clug_am_bayerischen_dlf_20261126_1746_91edc24f.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1d93bc56-849a-5b12-8f4c-117577ec4db8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Venedig 2028 - Hoor Al-Qasimi wird neue Biennale-Kuratorin",
-    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-26T16:40:41.000Z",
-    "url": "https://www.deutschlandfunk.de/venedig-2028-hoor-al-qasimi-wird-neue-biennale-kuratorin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/venedig_2028_hoor_al_qasimi_wird_neue_biennale_kuratorin_dlf_20261126_1740_dfeccd16.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bc124ea1-d700-5016-9b78-45a24f2e2ae4",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"From inside out\" - Wim Wenders' Film über den Architekten Peter Zumthor",
-    "summary": "Nicodemus, Katja www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-26T16:35:30.000Z",
-    "url": "https://www.deutschlandfunk.de/from-inside-out-wim-wenders-film-ueber-den-architekten-peter-zumthor-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/from_inside_out_wim_wenders_film_ueber_den_architekten_peter_dlf_20261126_1735_e4ebaae8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:a6ba8c9e-7fac-564e-a103-1a777933ef8f",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Krömers letzte Stunde\" - Der langsame Tod der deutschen Fernsehunterhaltung",
-    "summary": "Fischer, Sigrid www.deutschlandfunk.de, Corso",
-    "date": "2026-11-26T14:25:10.000Z",
-    "url": "https://www.deutschlandfunk.de/kroemers-letzte-stunde-der-langsame-tod-der-deutschen-fernsehunterhaltung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/kroemers_letzte_stunde_der_langsame_tod_der_deutschen_dlf_20261126_1525_8b517190.mp3?refId=corso-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:57aad0f7-d0f1-5fd5-ba7b-b08dd86c6291",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wie Aids Gesellschaft und Popkultur verändert hat",
-    "summary": "In seinem Buch \"Aids: Chronik einer Pandemie\" erzählt Axel Schock von einer Zeit, in der Popikonen ihre Homosexualität oder Erkrankung geheim hielten. Und er spürt den Auswirkungen der Krankheit nach - in der Popkultur und im Alltag der Menschen. Reimann, Christoph www.deutschlandfunk.de, Corso",
-    "date": "2026-11-26T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-thema-der-popkultur-autor-axel-schock-ueber-aids-chronik-einer-pandemie-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/20/55/a3/e92055a3-743a-49cd-a571-3a7f4c2d74ed/imago0764336608h-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/ein_thema_der_popkultur_autor_axel_schock_ueber_aids_chronik_dlf_20261126_1510_030a0832.mp3?refId=corso-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:d8e5c83d-3582-55e2-bd33-c69b4dd58470",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Veruschka: Supermodel, Fotografin - Matthias Harder. Newton-Stiftung zum Tod",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
-    "date": "2026-11-26T14:05:51.000Z",
-    "url": "https://www.deutschlandfunk.de/veruschka-supermodel-fotografin-matthias-harder-newton-stiftung-zum-tod-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/veruschka_supermodel_fotografin_matthias_harder_newton_dlf_20261126_1505_0b0ba664.mp3?refId=corso-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-der-rest-ist-geschichte:0a13f49d-8be4-55b3-94d9-1116da9e975a",
-    "source": "dlf-der-rest-ist-geschichte",
-    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
-    "type": "rss",
-    "title": "Longevity - Willst Du ewig leben?",
-    "summary": "Den körperlichen Verfall aufhalten, das Leben verlängern, am besten sogar den Tod verhindern: Was die Anhänger der Longevity-Bewegung heute predigen, ist nicht neu. Historische Verjüngungsmethoden reichten von Aderlass bis Brechmittel.<br><br><strong>Das erwartet Euch in dieser Folge: </strong><br><br>(02:00) Longevity, Transhumanismus, Biohacking: Was ist das?<br>(08:22) Das Gilgamesch-Epos und der Traum vom ewigen Leben<br>(11:20) Die goldenen Äpfel der Hesperiden in der griechischen Antike<br>(13:07) Ratschläge des antiken Arztes Hippokrates<br>(18:40) Hildegard von Bingen: Wellness im Mittelalter<br>(26:20) Im 19. Jahrhundert entwickelt sich die Medizin als Wissenschaft <br>(32:30) Was ist neu am Longevity-Trend?<br>(41:00) Wie die Longevity-Idee unseren Umgang mit dem Tod verändert<br><br><strong>Unsere Gäste in dieser Folge: </strong><br><br><ul><li><strong>Laura Hille </strong>ist Soziologin an der Universität Siegen. Doktorarbeit: „Biohacking und kybernetische Biopolitik. Zur technischen Reformulierung des Lebens“ (transcript, 2023)</li></ul><br><ul><li>Die Medizinhistorikerin <strong>Daniela Angetter-Pfeiffer </strong>forscht an der Österreichischen Akademie der Wissenschaften u.a. zu Langlebigkeits-Trends in der Geschichte.</li></ul><br><strong>Die Macherinnen und Macher dieser Folge: </strong><br><br>Host: Marlis Schaum<br>Recherche, Skript und Produktion: Katharina Peetz und Thomas Ibrahim<br>Faktencheck: Jule Dieterle, Lucie Elfering<br>Redaktion: Monika Dittrich<br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><ul><li><a href=\"https://www.deutschlandfunk.de/corona-pocken-impfung-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte </a>übers Impfen</li><li><a href=\"https://www.deutschlandfunk.de/wie-selbstbestimmt-darf-der-tod-sein-ueber-die-geschichte-der-sterbehilfe-dlf-7d56103b-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte </a>über Sterbehilfe</li><li><a href=\"https://www.deutschlandfunk.de/geburtenpolitik-bevoelkerung-staat-schlafzimmer-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte </a>über Geburtenpolitik</li></ul><br><strong>Unser Podcast-Tipp in dieser Woche: </strong><br><br><a href=\"https://www.deutschlandfunk.de/the-kids-are-alright-der-vermessene-koerper-1-100.html\" rel=\"noopener\" target=\"_blank\">The Kids are Alright</a> - Die Geschichte der Kinderkuren in der DDR<br><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-11-26T12:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/longevity-geschichte-tod-ewigkeit-100.html",
-    "image": "https://bilder.deutschlandfunk.de/7c/24/da/61/7c24da61-ba83-4fa1-8211-6ecc9ad8d0a7/lucas-cranach-jungbrunnen-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/26/longevity_willst_du_ewig_leben_dlf_20261126_1300_fd8f0617.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
-    "duration": "46 Min",
-    "tags": [
-      "geschichte",
-      "zeitgeschichte",
-      "gesellschaft",
-      "politik",
-      "bildung",
       "deutschlandfunk"
     ],
     "category": [
