@@ -1,5 +1,235 @@
 [
   {
+    "id": "dlf-corso:8c7f2bbf-f443-52fb-b29f-4110b7bc9154",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wechseln Sie zu unserem neuen Podcast \"Kultur aktuell\"!",
+    "summary": "Kulturthemen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Kultur finden Sie im neuen Podcast <a href=\"https://www.deutschlandfunk.de/kultur-aktuell-100.html\" rel=\"noopener\" target=\"_blank\">“Kultur aktuell”</a>. Die Sendung läuft immer montags bis freitags um 15.10 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-29T17:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-corso-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_corso_unger_dlf_20261130_0958_c126120c.mp3?refId=corso-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:03b6a3eb-33ed-55ad-af00-a8dd47b7f1d5",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dieser Podcast heißt künftig \"Kultur aktuell”",
+    "summary": "Mehr vertiefen, mehr verbinden, mehr verstehen: Dieser Podcast entwickelt sich weiter.<br><br>“Kultur aktuell” läuft immer Montag bis Freitag um 15.10 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-29T17:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-umbenannt-kultur-heute-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_umbenannt_kultur_heute_dlf_20261130_1507_8c015d57.mp3?refId=kultur-heute-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1cb17217-eb30-5545-a2f9-fe90a4facde1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kulturmeldungen 29.11.2026",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:56:03.000Z",
+    "url": "https://www.deutschlandfunk.de/kulturmeldungen-29-11-102.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/kulturmeldungen_29112026_dlf_20261129_1756_8f90bac3.mp3?refId=kultur-heute-104",
+    "duration": "3 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:98e6f654-1fc3-5826-9a2c-97e414f5409a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schwarze Frauen und Shakespeare - Ausstellung in Washington DC",
+    "summary": "Raith, Anne www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:51:00.000Z",
+    "url": "https://www.deutschlandfunk.de/schwarze-frauen-und-shakespeare-ausstellung-in-washington-dc-104.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/schwarze_frauen_und_shakespeare_ausstellung_in_washington_dc_dlf_20261129_1751_bb8f8190.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:bc4a7a10-6eea-520d-b5d8-785ccf34e803",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Emilia Nudossi\" - Das Theater Magdeburg befragt Lessing",
+    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:45:38.000Z",
+    "url": "https://www.deutschlandfunk.de/emilia-nudossi-das-theater-magdeburg-befragt-lessing-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/emilia_nudossi_das_theater_magdeburg_befragt_lessing_dlf_20261129_1745_d48e6960.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:bb9e7e02-c5a8-5d82-9197-cd2dee4d45cc",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sorgenkind Technik - \"Hoffmanns Erzählungen\" an der Kölner Oper",
+    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:40:25.000Z",
+    "url": "https://www.deutschlandfunk.de/sorgenkind-technik-hoffmanns-erzaehlungen-an-der-koelner-oper-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/sorgenkind_technik_hoffmanns_erzaehlungen_an_der_koelner_dlf_20261129_1740_e18d342d.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:efdc82f3-4227-5db4-be6a-72db0892b664",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gemeinsame Sache - \"Kabale und Liebe\" in Berlin und Hamburg",
+    "summary": "Behrendt, Barbara www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:30:30.000Z",
+    "url": "https://www.deutschlandfunk.de/gemeinsame-sache-kabale-und-liebe-in-berlin-und-hamburg-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/gemeinsame_sache_kabale_und_liebe_in_berlin_und_hamburg_dlf_20261129_1735_698a3bc8.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:520d55c0-4e7f-5874-92d4-2a51985c19d0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Cosa Nostra - Uraufführung einer Mafia-Oper von Anno Schreier in Nürnberg",
+    "summary": "Fuchs, Jörn Florian www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/cosa-nostra-urauffuehrung-einer-mafia-oper-von-anno-schreier-in-nuernberg-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/cosa_nostra_urauffuehrung_einer_mafia_oper_von_anno_schreier_dlf_20261129_1730_9d894d98.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:ead7fa85a56a0f096f5af598167d9705",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Mord als Versicherungsfall: Das Massaker auf der Zong",
+    "summary": "<p>Für die Crew der \"Zong\" sind die Sklaven an Bord nur Fracht: 132 Menschen werfen sie am 29.11.1781 über Bord, um die Versicherung zu kassieren. Die Tat beschleunigt das Ende des Sklavenhandels.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Heiner Wember:</strong><br><ul><li>welche wirtschaftlichen Interessen hinter dem Massaker auf einem britischen Sklavenschiff stecken,</li><li>warum ein Gerichtsprozess über verlorene \"Fracht\" für große Empörung sorgt,</li><li> wie ausgerechnet eine Zuckerdose zum Symbol des Widerstands gegen die Sklaverei wird.</li></ul><br>Am 29. November 1781 beginnt auf dem britischen Sklavenschiff \"Zong\" ein grausames Massaker. Die Besatzung wirft 132 versklavte Männer, Frauen und Kinder ins Meer, viele von ihnen gefesselt. Angeblich reichen die Trinkwasservorräte nicht mehr aus. Doch hinter der Tat steckt ein wirtschaftliches Kalkül.<br><br>Als der Fall zwei Jahre später vor einem Londoner Gericht landet, geht es nicht um Mord, sondern um Geld. Die Schiffseigner fordern eine Entschädigung für die Sklaven von ihrer Versicherung. Der Prozess sorgt in der Öffentlichkeit für große Empörung und gibt einer noch jungen Bewegung entscheidenden Auftrieb: dem Kampf gegen die Sklaverei.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Andreas Eckert, Historiker mit Schwerpunkt afrikanische Geschichte und Kolonialgeschichte, Humboldt-Universität zu Berlin</li><li>James Walvin (emeritiert), Historiker und Experte für die Geschichte der Sklaverei, University of York, Großbritannien</li><li>James Walvin: The Zong - A Massacre, the Law & the End of Slavery, Yale 2011</li><li>Andreas Eckert: Geschichte der Sklaverei - Von der Antike bis ins 21. Jahrhundert, München 2024</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:99c0171da8f8a9ab/\" rel=\"noopener\" target=\"_blank\">Nat Turners blutige Rebellion: umstrittenes Fanal für Freiheit</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:d0d07cd12f130911/\" rel=\"noopener\" target=\"_blank\">Eine Prinzessin als \"Erlöserin\"? Brasiliens Ende der Sklaverei</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:a7253f3762c0e00f/\" rel=\"noopener\" target=\"_blank\">Der Muskatnuss-Kapitalismus von 1621 und die mörderischen Folgen</a></li><li><a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/sklaven110.html\" rel=\"noopener\" target=\"_blank\">20.08.1619 - Erste Sklaven in Nordamerika</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macher hinter diesem Zeitzeichen: </strong><br>Autor: Heiner Wember<br>Redaktion: Frank Zirpins<br>Technik: Moritz Raestrup",
+    "date": "2026-11-29T05:00:08.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-mord-als-versicherungsfall-das-massaker-auf-der-zong-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-zong-massaker-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/16/64e00714-5003-45c5-b769-e18ad49c65b6/64e00714-5003-45c5-b769-e18ad49c65b6_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-das-feature:65229a67-c594-5446-a489-874561ae6d1b",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -89,58 +319,6 @@
     "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/war_oma_nazi_die_zeit_datenprojekt_ueber_frauen_in_der_ns_dlf_20261128_1741_ff304841.mp3?refId=kultur-heute-104",
     "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b4f2ec4-e655-5a67-9246-53100af97c88",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Nussknacker\" - Berlin erneuert den Ballett-Klassiker",
-    "summary": "Nehring, Elisabeth www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-nussknacker-berlin-erneuert-den-ballett-klassiker-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_nussknacker_berlin_erneuert_den_ballett_klassiker_dlf_20261128_1736_a72f66f8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:70bd2563-fa53-5995-8379-b93990b26dc9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Labor des urbanen Gedächtnisses - Eröffnung des London Museum Smithfield",
-    "summary": "Pfister, Sandra www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:31:20.000Z",
-    "url": "https://www.deutschlandfunk.de/labor-des-urbanen-gedaechtnisses-eroeffnung-des-london-museum-smithfield-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/labor_des_urbanen_gedaechtnisses_eroeffnung_des_london_dlf_20261128_1731_da2ea2d9.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",
@@ -305,110 +483,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:7deb3949-d4cf-5d2b-8692-cf02d88cbcd8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kulturmeldungen 27.11.2026",
-    "summary": "Hübert, Henning www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:56:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-27-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/kulturmeldungen_27112026_dlf_20261127_1756_3c127faa.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3be311e1-c1c7-5cdd-bb7d-d48e4ef7c1e1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wiederentdeckung im ZKM Karlsruhe: \"Hidden on Tape - Frühe Videokunst in Europa\"",
-    "summary": "Wetzel, Marie-Dominique www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wiederentdeckung-im-zkm-karlsruhe-hidden-on-tape-fruehe-videokunst-in-europa-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/wiederentdeckung_im_zkm_karlsruhe_hidden_on_tape_fruehe_dlf_20261127_1752_d2153f7f.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:75609c04-b72e-508e-814a-b56a127fe333",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Catarina, oder Von der Schönheit, Faschisten zu töten",
-    "summary": "Leibold, Christoph www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/catarina-oder-von-der-schoenheit-faschisten-zu-toeten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/catarina_oder_von_der_schoenheit_faschisten_zu_toeten_dlf_20261127_1747_77149f61.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e6d8f39c-a9c7-5223-a4c3-9c8b31011498",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Freiräume\": Kunstmuseum Bonn zeigt Wandel und weiblichen Widerstand",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/freiraeume-kunstmuseum-bonn-zeigt-wandel-und-weiblichen-widerstand-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/freiraeume_kunstmuseum_bonn_zeigt_wandel_und_weiblichen_dlf_20261127_1741_2813cd0a.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-corso:ee2572ba-f150-5eff-9955-36491919cf8b",
     "source": "dlf-corso",
     "sourceTitle": "Corso – Deutschlandfunk",
@@ -430,81 +504,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:dbb43439-a7b2-59ce-8e6c-a9d55554923d",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Changes - turn and face the strange\" - Wandel im Pop von Bowie bis Beyoncé",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Corso",
-    "date": "2026-11-27T14:09:58.000Z",
-    "url": "https://www.deutschlandfunk.de/changes-turn-and-face-the-strange-wandel-im-pop-von-bowie-bis-beyonc-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/changes_turn_and_face_the_strange_wandel_im_pop_von_bowie_dlf_20261127_1509_cae929a9.mp3?refId=corso-104",
-    "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:41d3ae66b4bc7a7085f422e7157bedaa",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Chlodwig I.: Wie ein Frankenkönig Gallien erobert",
-    "summary": "<p>Chlodwig besiegt Rivalen, vereint fränkische Teilreiche und lässt sich taufen. Sein Aufstieg prägt Europa weit über das Ende der Antike hinaus. Er stirbt am 27.11.511.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Claudia Friedrich:</strong><br><ul><li>wie Archäologen auf das Grab von Chlodwigs Vater stoßen,</li><li>warum ein Krieger wegen einer Vase sein Leben verliert,</li><li>welche Rolle Chlodwigs Frau bei seiner Annäherung an das Christentum spielt,</li><li>warum Chlodwig später zum Vorbild französischer Könige wird.</li></ul><br>Chlodwig I. wächst in einer Zeit auf, in der das Weströmische Reich zerfällt und zahlreiche Herrscher um die Macht in Gallien kämpfen. Der Spross der Merowinger-Dynastie setzt sich mit militärischem Geschick, politischen Bündnissen und großer Härte gegen Rivalen und den letzten römischen Machthaber nördlich der Alpen durch und schafft das erste fränkische Großreich.<br><br>Zugleich vollzieht er einen folgenreichen Wandel: Der heidnische Krieger lässt sich taufen und bindet die christliche Kirche eng an seine Herrschaft. Sein Frankenreich wird zum Ausgangspunkt der französischen und deutschen Geschichte und prägt die politische Ordnung des frühen Mittelalters weit über seinen Tod am 27. November 511 hinaus. Chlodwig I. geht daher als Begründer Europas in die Geschichte ein.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Matthias Becher (Autor und Professor für mittelalterliche Geschichte an der Universität Bonn) </li><li>Gregor von Tours: Zehn Bücher Geschichten. Vollständig überarbeitete Übersetzung. Wiesbaden 2021</li><li>Matthias Becher: Chlodwig I. Der Aufstieg der Merowinger und das Ende der antiken Welt. München 2011</li><li>Mischa Meier und Steffen Patzold (Hg.): Chlodwigs Welt. Organisation von Herrschaft um 500 (Reihe: Roma Aeterna). Stuttgart 2014</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-karl-martell-schlacht-tours-poitiers-100.html\" rel=\"noopener\" target=\"_blank\">25. Oktober 732 - Karl Martell und die Schlacht bei Tours und Poitiers</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/koenig-pippin-100.html\" rel=\"noopener\" target=\"_blank\">24.09.0768 - Todestag von König Pippin III.</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Claudia Friedrich<br>Redaktion: Sefa Inci Suvak und Ronald Feisel",
-    "date": "2026-11-27T05:00:14.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-chlodwig-i-wie-ein-frankenkoenig-gallien-erobert-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-chlodwig-I-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/17/57fcf588-a519-4e60-819c-0e639c29d239/57fcf588-a519-4e60-819c-0e639c29d239_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:4feab688-0ada-5abb-b32b-244ff3892503",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Dieser Podcast heißt künftig \"Köpfe”",
-    "summary": "Mehr vertiefen, mehr verbinden, mehr verstehen: Dieser Podcast entwickelt sich weiter.<br><br><a href=\"https://www.deutschlandfunk.de/koepfe-100.html\" rel=\"noopener\" target=\"_blank\">“Köpfe”</a> läuft immer am samstags um 11.05 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
-    "date": "2026-11-26T19:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-umbenannt-zeitzeugen-102.html",
-    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_umbenannt_zeitzeugen_dlf_20261130_0923_90036224.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "1 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
     ],
     "language": "de"
   }
