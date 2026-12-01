@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:df2c441f-3633-5193-8667-88e86415b30a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Anne Serre: \"Ein Leopardenhut\"",
+    "summary": "Fuchs, Undine www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:47:30.000Z",
+    "url": "https://www.deutschlandfunk.de/anne-serre-ein-leopardenhut-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/anne_serre_ein_leopardenhut_dlf_20261130_1547_8e4a9642.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ef86d08f-16d0-5e0c-b423-3a0a55deab68",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Push the bean\" - Gebäuderücken als Gemeinschaftserlebnis",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/push-the-bean-gebaeuderuecken-als-gemeinschaftserlebnis-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/push_the_bean_gebaeuderuecken_als_gemeinschaftserlebnis_dlf_20261130_1547_254914fb.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:78c41daa-19ba-545d-94ec-e6326f9ae80e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wie gefährlich ist politische Satire heute? Comedian Muhsin Omurca im Gespräch",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:35:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wie-gefaehrlich-ist-politische-satire-heute-comedian-muhsin-omurca-im-gespraech-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/wie_gefaehrlich_ist_politische_satire_heute_comedian_muhsin_dlf_20261130_1535_634793ab.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:c482fdb0-0326-5ef9-81bb-aa57ee2735aa",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Karnevalswagen vor Gericht - Jacques Tillys Satire und das Moskauer Urteil",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:28:20.000Z",
+    "url": "https://www.deutschlandfunk.de/karnevalswagen-vor-gericht-jacques-tillys-satire-und-das-moskauer-urteil-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/karnevalswagen_vor_gericht_jacques_tillys_satire_und_das_dlf_20261130_1528_20467811.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d4f8e52a-ceaf-5b26-a846-45e041144ca7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Das Klassenfoto\" - Ausstellung im NS-Dokuzentrum München",
+    "summary": "Krone, Tobias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:22:30.000Z",
+    "url": "https://www.deutschlandfunk.de/das-klassenfoto-ausstellung-im-ns-dokuzentrum-muenchen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/das_klassenfoto_ausstellung_im_ns_dokuzentrum_muenchen_dlf_20261130_1522_c244215a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:714b993a-8361-550a-ae01-450466eb6057",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Positive Franco-Mythen – Spaniens Umgang mit der Geschichte",
+    "summary": "Ein halbes Jahrhundert nach Ende der Diktatur geht in Spanien der Streit um die Geschichte weiter. Rechte Influencer verbreiten ein positives Bild Francos. Welchen Einfluss dessen Erbe heute wieder hat, erklärt Literaturwissenschaftler Georg Pichler. Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/positive-franco-mythen-spaniens-umgang-mit-seiner-geschichte-georg-pichler-100.html",
+    "image": "https://bilder.deutschlandfunk.de/c3/26/07/2e/c326072e-5396-4002-b743-1dfa0ee26b0f/franco-mausoleum-faschistengruss-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/positive_franco_mythen_spaniens_umgang_mit_seiner_geschichte_dlf_20261130_1512_594284f0.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-corso:8c7f2bbf-f443-52fb-b29f-4110b7bc9154",
     "source": "dlf-corso",
     "sourceTitle": "Corso – Deutschlandfunk",
@@ -114,162 +270,6 @@
     "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/emilia_nudossi_das_theater_magdeburg_befragt_lessing_dlf_20261129_1745_d48e6960.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bb9e7e02-c5a8-5d82-9197-cd2dee4d45cc",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sorgenkind Technik - \"Hoffmanns Erzählungen\" an der Kölner Oper",
-    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:40:25.000Z",
-    "url": "https://www.deutschlandfunk.de/sorgenkind-technik-hoffmanns-erzaehlungen-an-der-koelner-oper-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/sorgenkind_technik_hoffmanns_erzaehlungen_an_der_koelner_dlf_20261129_1740_e18d342d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:efdc82f3-4227-5db4-be6a-72db0892b664",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gemeinsame Sache - \"Kabale und Liebe\" in Berlin und Hamburg",
-    "summary": "Behrendt, Barbara www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:30:30.000Z",
-    "url": "https://www.deutschlandfunk.de/gemeinsame-sache-kabale-und-liebe-in-berlin-und-hamburg-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/gemeinsame_sache_kabale_und_liebe_in_berlin_und_hamburg_dlf_20261129_1735_698a3bc8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:520d55c0-4e7f-5874-92d4-2a51985c19d0",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Cosa Nostra - Uraufführung einer Mafia-Oper von Anno Schreier in Nürnberg",
-    "summary": "Fuchs, Jörn Florian www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/cosa-nostra-urauffuehrung-einer-mafia-oper-von-anno-schreier-in-nuernberg-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/cosa_nostra_urauffuehrung_einer_mafia_oper_von_anno_schreier_dlf_20261129_1730_9d894d98.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:61d6fb57-a57b-50ba-a675-c713042eb7cf",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kulturmeldungen 28.11.2026",
-    "summary": "Siniawski, Adalbert www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:57:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-28-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/kulturmeldungen_28112026_dlf_20261128_1757_242bcb7d.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f0bb5769-2769-5d6e-95c1-726f468f21a8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Meister und Margarita\" - Groteskes Moskau-Panorama am Theater Mannheim",
-    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-meister-und-margarita-groteskes-moskau-panorama-am-theater-mannheim-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_meister_und_margarita_groteskes_moskau_panorama_am_dlf_20261128_1752_8c310471.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:be850c09-b1a8-54e7-ba5d-948673aedf5e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "War Oma Nazi? \"Die Zeit\"-Datenprojekt über Frauen in der NS-Diktatur",
-    "summary": "Luerweg, Susanne; Kramer, Nicole www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/war-oma-nazi-die-zeit-datenprojekt-ueber-frauen-in-der-ns-diktatur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/war_oma_nazi_die_zeit_datenprojekt_ueber_frauen_in_der_ns_dlf_20261128_1741_ff304841.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
     "tags": [
       "kultur",
       "theater",
