@@ -1,15 +1,41 @@
 [
   {
-    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
+    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
+    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
+    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
     "tags": [
       "kultur",
@@ -26,17 +52,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
+    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
-    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
+    "title": "Jon Fosse: Vaim. Das Hotel",
+    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",
@@ -52,16 +78,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
+    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:13:00.000Z",
-    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
+    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
     "duration": "7 Min",
     "tags": [
       "kultur",
@@ -78,17 +104,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:6a776392-3b0b-5f33-93d6-5aa461197b0e",
+    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Kultur aktuell 08.12.2026, komplette Sendung",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-08-12-2026-komplette-sendung-100.html",
+    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
+    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/kultur_aktuell_08122026_komplette_sendung_dlf_20261208_1510_a34fa939.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
     "tags": [
       "kultur",
       "theater",
@@ -100,32 +126,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-das-feature:91450a9b-85ad-57c9-afb7-fdbc30f37866",
-    "source": "dlf-das-feature",
-    "sourceTitle": "Das Feature – Deutschlandfunk",
-    "type": "rss",
-    "title": "Berlin-St.-Florent - Landschaften lesen mit Julien Gracq",
-    "summary": "Unter den großen Schriftstellern Frankreichs ist Julien Gracq derjenige, der wenig Aufsehen um seine Person machte. Umso beredter, ja schier unergründlich, sind die Landschaften, die er beschreibt. Die Autorin hat in ihnen eine Zuflucht gefunden.<br> <br><strong>Das erwartet Euch in dieser Doku: </strong><br>Aus dem urbanen Lärm reiste Andra Joeckle hin zu Gracqs Geburtsort in Westfrankreich, hinein in ein Boot auf einen Nebenarm der Loire, die Èvre, wie einst Gracq. Selbstmörderfelsen, Cembalowiesen, Amazonien der Loire: der Abgleich der Wahrnehmungen Gracqs mit der eigenen wird zum Selbstversuch. Kann man sich in eine Landschaft hineinlesen? Kann Literatur Realität verändern? Die Antwort gibt die Rückkehr: Die Èvre fließt weiter, mitten in Berlin.<br><br>Mit besonderem Dank an den Leiter der Maison Julien Gracq, Jérémy Fabre, Jacques Boislève und Martine Marchand. <br><br>+++++<br><br>Andra Joeckle, 1967 in Freiburg geboren, studierte Deutsche Philologie in München und Paris. Sie lebt als Schriftstellerin und Übersetzerin in Berlin. Ihr Feature „Krakau mit Händen und Füßen“ (Deutschlandradio Kultur 2009) gewann den deutsch-polnischen Journalistenpreis. Sie war Stadtschreiberin in Hermannstadt, Rumänien. 2017 erschien ihr jüngstes Prosawerk „Novembertango“, entstanden nach dem Hörspiel „Das Tangotier“ (Deutschlandradio Kultur 2014). Zuletzt fürs Radio: „Kostbarkeiten, Sammelleidenschaft und Krise. Das wilde Phänomen der Zu-verschenken-Kartons“ (MDR 2024).<br><br>+++++<br><br><strong>Mehr zum Thema in der Deutschlandfunk-App*</strong><br><ul><li><a href=\"https://www.hoerspielundfeature.de/irre-gaerten-100.html\" rel=\"noopener\" target=\"_blank\">Von der gleichen Autorin ein Feature über Jorge Luis Borges: Irre Gärten</a></li></ul><br>++++<br><br>Mit: Dominique Horwitz<br>Ton: Jean Scymczak<br>Redaktion: Ingo Kottkamp<br>Regie: die Autorin<br>Deutschlandfunk 2026<br><br>+++++<br><br><strong>Unser Podcast-Tipp:</strong><br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-12-08T07:01:00.000Z",
-    "url": "https://www.hoerspielundfeature.de/berlin-st-florent-landschaften-lesen-mit-julien-gracq-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e3/89/e8/58/e389e858-faa3-4b6b-a6ca-5b5631f2f721/berlin-st-florent-julien-gracq-feature-bild-evre-loire-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/12/berlin_st_florent_landschaften_lesen_mit_julien_gracq_drk_20261212_1805_2811932f.mp3?refId=das-feature-104",
-    "duration": "50 Min",
-    "tags": [
-      "feature",
-      "dokumentation",
-      "gesellschaft",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Feature"
     ],
     "language": "de"
   }
