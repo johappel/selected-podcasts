@@ -1,5 +1,29 @@
 [
   {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4123774",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Warum Wale zu schützen gut fürs Klima ist",
+    "summary": "<strong>Riesige Meeressäuger unter Druck</strong>\n<p>Wale und Delfine sind nicht nur in weit entfernten Ozeanen zu Hause, sondern auch im Mittelmeer. Im Pelagos-Schutzgebiet zwischen Korsika und Sardinien leben acht verschiedene Arten, darunter Finnwale, Pottwale und mehrere Delfinarten. Doch selbst in diesem Schutzgebiet sind die Tiere zahlreichen Gefahren ausgesetzt. Kollisionen mit großen Schiffen etwa enden für viele Wale tödlich.</p>\n<p>„Ocean Care“ ist eine Nonprofitorganisation aus der Schweiz, die sich unter anderem für stillere Ozeane einsetzt. Denn der Unterwasserlärm, der durch militärische Sonargeräte, die Suche nach Öl und Gas und den Schiffsverkehr entsteht, stört die Kommunikation der Tiere, erschwert die Orientierung und kann sogar zu Massenstrandungen führen.</p>\n<strong>Wie Wale das Klima schützen </strong>\n<p>Wale sind wichtige Helfer im Kampf gegen die Klimakrise. Sie speichern Kohlenstoff in ihren Körpern, der nach ihrem Tod teilweise über Jahrtausende am Meeresboden gebunden bleiben kann. Außerdem bringen sie durch ihre Ausscheidungen Nährstoffe aus der Tiefe an die Oberfläche. Das fördert das Wachstum von Phytoplankton, das wiederum CO₂ bindet. Umso wichtiger ist es, die Meeressäuger besser zu schützen, sagen die Fachleute. Dabei helfen auch die Faszination und das Staunen.</p>\n<p>Technische Frühwarnsysteme mit Unterwassermikrofonen sollen Schiffe künftig rechtzeitig auf Wale aufmerksam machen. Und Modellrechnungen zeigen: Wenn nur zehn Prozent der weltweiten Schiffsflotte langsamer fahren würden, könnte sich das Kollisionsrisiko halbieren. Gleichzeitig würden die Treibhausgasemissionen der Schiffe um bis zu 13 Prozent sinken.</p>\n<p>Was Verbraucherinnen und einfache Bürger für den Schutz von Walen tun können, das erzählt Autorin <strong>Laura Anninger</strong> in dieser Folge von „Mission Energiewende“ im Gespräch mit <em>detektor.fm</em>-Moderatorin Ina Lebedjew. Laura war für eine Woche mit Fachleuten auf einem Walforschungsschiff unterwegs, auf Einladung der Nonprofitorganisation „Ocean Care“.</p>",
+    "date": "2026-12-22T04:30:19.000Z",
+    "url": "https://feedpress.me/link/19604/17574776/mission-energiewende-wale-im-mittelmeer",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261222missionenergiewendewaaleimmittelmeer.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261222missionenergiewendewaaleimmittelmeer.63.mp3",
+    "duration": "36 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "detektor-fm-spektrum:https-detektor-fm-p-4128421",
     "source": "detektor-fm-spektrum",
     "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
@@ -203,30 +227,6 @@
     "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1796/28/20261211-02antriteisenbahnromantik.63.mp3",
     "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1796/28/20261211-02antriteisenbahnromantik.63.mp3",
     "duration": "56 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4123245",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Atomkernuhr: Neue Ära der Zeitmessung?",
-    "summary": "<p>Forschende haben in diesem Jahr einen ersten funktionsfähigen Prototypen einer Atomkernuhr entwickelt. Seit Jahrzehnten suchen Physikerinnen und Physiker nach Möglichkeiten, die Zeit noch präziser messen zu können als mit heutigen Atomuhren. Ein wichtiger Schritt ist jetzt mit dem Prototypen einer Forschungsgruppe um den Physiker Thorsten Schumm von der Technischen Universität Wien gelungen.</p>\n<p>Die international synchronisierte Zeit basiert bislang auf Cäsium-Atomuhren. Sie nutzen einen bestimmten Übergang zwischen zwei Energiezuständen des Cäsiumatoms. Die dabei entstehende Mikrowellenstrahlung dient als extrem regelmäßiger Taktgeber. Die besten Cäsiumuhren sind bereits so genau, dass sie über sehr lange Zeiträume nur minimal von einer idealen Uhr abweichen.</p>\n<p>Eine Atomkernuhr könnte noch genauer sein. Anders als herkömmliche Atomuhren nutzt der neue Prototyp nämlich nicht Übergänge in der Elektronenhülle, sondern Schwingungen im Atomkern zur Zeitmessung. Der Prototyp konnte bereits 24 Stunden lang ohne äußeren Eingriff laufen.</p>\nVon der Idee zur Atomkernuhr\n<p>Übergänge im Atomkern erzeugen Strahlung mit deutlich höheren Frequenzen als Übergänge in der Elektronenhülle. Je höher die Frequenz des Taktgebers, desto genauer lässt sich die Zeit bestimmen. Außerdem ist der Atomkern besser vor störenden Einflüssen seiner Umgebung abgeschirmt. Dadurch könnte eine Kernuhr nicht nur besonders stabil sein, sondern auch empfindlicher auf bestimmte physikalische Effekte reagieren.</p>\n<p>Die Idee für eine solche Uhr entwickelte Ekkehard Peik von der Physikalisch-Technischen Bundesanstalt bereits 2003. Er widmet sich auch der Frage, was Zeit eigentlich ist.</p>\n<p>Sollte die Technik ihre Erwartungen erfüllen, könnte sie künftig nicht nur die Zeitmessung verbessern, sondern auch präzisere Navigation, stabilere Kommunikationsnetze und neue physikalische Messungen ermöglichen.</p>\n<p><strong>Katharina Menne</strong> ist Redakteurin bei <em>Spektrum der Wissenschaft</em>. Im Gespräch mit <em>detektor.fm</em>-Moderator Marc Zimmer erklärt sie, wie die Atomkernuhr funktioniert und inwiefern das eine Revolution bedeuten könnte. Außerdem erklärt sie, warum Zeit zu messen auch immer damit zu tun hat, Zeit überhaupt zu verstehen.</p>",
-    "date": "2026-12-11T04:00:33.000Z",
-    "url": "https://feedpress.me/link/19604/17567787/spektrum-podcast-atomkernuhr",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261211spektrum-podcastatomuhr.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261211spektrum-podcastatomuhr.63.mp3",
-    "duration": "22 Min",
     "tags": [
       "wissenschaft",
       "forschung",
